@@ -49,6 +49,26 @@ Tous les paramètres se règlent dans `.env`.
 
 ---
 
+## Page web
+
+**https://epickathons.vercel.app** — protégée par mot de passe (identifiant au choix).
+
+- Liste des hackathons à venir groupée par mois, panneau « Prochains départs depuis Nice ».
+- Filtres : recherche, accès, sur place / en ligne, coût maximum, vérifiés seulement.
+- Bandeau de mise à jour (orange si la collecte a échoué ou date de plus de 8 jours).
+- Téléchargement du rapport PDF de l'agent et impression de la sélection filtrée.
+
+Fonctionnement :
+
+- Le site (dossier `web/`, HTML/CSS/JS sans framework) est hébergé sur Vercel, offre gratuite,
+  dossier racine `hackathon-finder/web`.
+- `web/middleware.js` demande le mot de passe pour **tout** le site, données et PDF compris.
+  Le mot de passe est la variable `SITE_PASSWORD` définie dans Vercel, jamais dans le dépôt ;
+  sans elle, le site reste fermé.
+- Après chaque collecte, l'agent copie `hackathons.json` et le rapport PDF dans `web/data/`,
+  committe **uniquement ces deux fichiers** et les pousse sur GitHub (`GITHUB_TOKEN`, clé limitée
+  à ce dépôt) ; Vercel redéploie alors la page tout seul. `PUBLISH=0` dans `.env` désactive ce push.
+
 ## Installation
 
 Prérequis : Ubuntu, Python 3.11 ou plus, une clé API Claude.
@@ -127,11 +147,14 @@ hackathon_finder/
 ├── verify.py     vérification sur les sites officiels, conditions d'accès
 ├── travel.py     estimation du coût depuis Nice
 ├── export.py     export JSON pour la page web
+├── report.py     rapport PDF joint au résumé et téléchargeable sur la page
+├── publish.py    publication des données de la page sur GitHub
 ├── notify.py     notifications Telegram et mail
 ├── db.py         base SQLite (fiches, alias de doublons, cache des pages, historique)
 ├── models.py     modèle d'un hackathon
 ├── france.py     reconnaissance d'un lieu français et d'un vrai hackathon
 └── config.py     lecture de .env
+web/              page web (Vercel) : index.html, style.css, app.js, middleware.js, data/
 data/
 ├── hackathons.db         base de données
 ├── backup-*.db           sauvegardes automatiques avant chaque fusion
@@ -154,5 +177,4 @@ data/
 
 ## Prochaines étapes
 
-- Page web hébergée sur Vercel (liste, filtres, date de mise à jour, **export PDF**).
 - Plafond Epitech par nuit d'hôtel et nombre d'étudiants par déplacement, pour des coûts plus justes.
