@@ -1,0 +1,10 @@
+httpx
+anthropic
+beautifulsoup4
+lxml
+fastapi
+uvicorn
+jinja2
+python-dotenv
+pytest
+reportlab

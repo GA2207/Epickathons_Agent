@@ -1,0 +1,9 @@
+{
+  "name": "epickathons-web",
+  "private": true,
+  "type": "module",
+  "description": "Page web des hackathons en France (Epickathons Agent), protégée par mot de passe",
+  "dependencies": {
+    "@vercel/functions": "^3.12.1"
+  }
+}

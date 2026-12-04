@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hackathons en France, depuis Epitech Nice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top__inner">
+    <div>
+      <h1>Hackathons en France</h1>
+      <p class="top__sub">Ce qui arrive, qui peut y aller, et ce que coûte le voyage depuis Epitech Nice.</p>
+    </div>
+    <p class="status" id="status" role="status">Chargement de la liste…</p>
+  </div>
+</header>
+
+<main>
+  <section class="board" aria-labelledby="board-title">
+    <div class="board__inner">
+      <h2 id="board-title">Prochains départs depuis Nice</h2>
+      <ol class="board__rows" id="board"></ol>
+    </div>
+  </section>
+
+  <section class="tools" aria-label="Filtres et export">
+    <form class="filters" id="filters">
+      <label class="field field--grow">
+        <span>Rechercher</span>
+        <input type="search" id="q" placeholder="Nom, ville, thème…" autocomplete="off">
+      </label>
+      <label class="field">
+        <span>Accès</span>
+        <select id="access">
+          <option value="">Tous</option>
+          <option value="open">Accessible à un étudiant Epitech</option>
+          <option value="everyone">Ouvert à tous</option>
+          <option value="students">Étudiants</option>
+          <option value="unknown">Non précisé</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Format</span>
+        <select id="format">
+          <option value="">Tous</option>
+          <option value="onsite">Sur place</option>
+          <option value="online">En ligne</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Coût maximum</span>
+        <select id="budget">
+          <option value="">Sans limite</option>
+          <option value="50">50 €</option>
+          <option value="200">200 €</option>
+          <option value="350">350 €</option>
+          <option value="500">500 €</option>
+        </select>
+      </label>
+      <label class="check">
+        <input type="checkbox" id="verified">
+        <span>Vérifiés seulement</span>
+      </label>
+    </form>
+    <div class="export">
+      <a class="button button--primary" id="pdf" href="data/rapport-hackathons.pdf" download>Télécharger le rapport PDF</a>
+      <button class="button" type="button" id="print">Imprimer la sélection</button>
+    </div>
+  </section>
+
+  <section class="list" aria-live="polite">
+    <p class="count" id="count"></p>
+    <div id="months"></div>
+  </section>
+
+  <footer class="notes">
+    <p><strong>Vérifié</strong> : les dates ont été retrouvées mot pour mot sur la page de l'organisateur.
+      <strong>À vérifier</strong> : aucune page officielle trouvée, l'information vient d'un site tiers.</p>
+    <p id="cost-note">Coûts : estimation par personne, hors repas et inscription, pas un prix de billet.</p>
+    <p>Les conditions d'accès sont à relire sur le site de l'organisateur avant toute inscription.
+      Liste établie automatiquement par Epickathons Agent, un prototype mis à jour chaque lundi.</p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

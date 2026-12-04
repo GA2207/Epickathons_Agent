@@ -1,0 +1,14 @@
+# Secrets : ne jamais publier
+.env
+
+# Environnements et caches
+.venv/
+__pycache__/
+.pytest_cache/
+web/node_modules/
+web/.vercel/
+
+# Données locales de l'agent (base, sauvegardes, journaux, exports bruts)
+/data/
+
+# Seules les données de la page (web/data/) sont publiées.

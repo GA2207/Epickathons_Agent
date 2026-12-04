@@ -1,0 +1,165 @@
+:root {
+  --ink: #0B3B5C;      /* encre azur */
+  --sea: #1F6F9F;      /* mer */
+  --sun: #F4B942;      /* soleil */
+  --paper: #FBFCFD;
+  --line: #D5DEE6;
+  --muted: #56697A;
+  --alert: #B45309;
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --text: "Barlow", "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.5 var(--text);
+}
+a { color: var(--sea); }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid var(--sun);
+  outline-offset: 2px;
+}
+
+/* En-tête */
+.top { border-bottom: 1px solid var(--line); }
+.top__inner, .board__inner, .tools, .list, .notes {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding-inline: 1.25rem;
+}
+.top__inner {
+  display: flex; flex-wrap: wrap; gap: 1rem 2rem;
+  align-items: flex-end; justify-content: space-between;
+  padding-block: 2rem 1.25rem;
+}
+h1 {
+  margin: 0;
+  font: 700 clamp(2.4rem, 6vw, 3.6rem)/0.95 var(--display);
+  letter-spacing: -0.01em;
+}
+.top__sub { margin: 0.5rem 0 0; color: var(--muted); max-width: 38rem; }
+.status {
+  margin: 0; padding: 0.4rem 0.8rem; border-radius: 999px;
+  background: #E6F0F6; font-weight: 500; font-size: 0.92rem;
+}
+.status--warn { background: #FDF0DC; color: var(--alert); }
+
+/* Tableau des départs : l'élément marquant de la page */
+.board { background: var(--ink); color: #fff; }
+.board__inner { padding-block: 1.75rem 2rem; }
+.board h2 {
+  margin: 0 0 1rem;
+  font: 600 1.35rem/1.2 var(--display);
+  color: var(--sun);
+}
+.board__rows { list-style: none; margin: 0; padding: 0; }
+.board__row {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(7rem, 11rem) 1fr auto;
+  gap: 0.25rem 1.25rem; align-items: baseline;
+  padding: 0.7rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+.board__date { font: 600 1.25rem/1 var(--display); color: var(--sun); font-variant-numeric: tabular-nums; }
+.board__city { font: 700 1.6rem/1 var(--display); text-transform: none; }
+.board__name { color: #D8E6F0; overflow-wrap: anywhere; }
+.board__name a { color: inherit; text-decoration-color: rgba(255, 255, 255, 0.35); }
+.board__cost { font: 600 1.25rem/1 var(--display); text-align: right; white-space: nowrap; }
+.board__cost small { display: block; font: 400 0.8rem/1.3 var(--text); color: #A9C3D6; }
+.board__empty { color: #A9C3D6; }
+
+/* Filtres et export */
+.tools {
+  display: flex; flex-wrap: wrap; gap: 1rem 2rem;
+  align-items: flex-end; justify-content: space-between;
+  padding-block: 1.5rem 0.5rem;
+}
+.filters { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; align-items: flex-end; flex: 1 1 36rem; }
+.field { display: grid; gap: 0.25rem; font-size: 0.85rem; color: var(--muted); }
+.field--grow { flex: 1 1 14rem; }
+.field input, .field select {
+  font: inherit; font-size: 0.95rem; color: var(--ink);
+  padding: 0.5rem 0.6rem; border: 1px solid var(--line); border-radius: 6px; background: #fff;
+  min-height: 2.5rem;
+}
+.check { display: flex; gap: 0.4rem; align-items: center; min-height: 2.5rem; font-size: 0.95rem; }
+.check input { width: 1.1rem; height: 1.1rem; accent-color: var(--sea); }
+.export { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.button {
+  font: 600 0.95rem/1 var(--text); color: var(--ink); text-decoration: none; cursor: pointer;
+  padding: 0.75rem 1rem; border: 1px solid var(--ink); border-radius: 6px; background: transparent;
+}
+.button--primary { background: var(--sun); border-color: var(--sun); }
+.button:hover { background: #F0F4F8; }
+.button--primary:hover { background: #E9AC2F; }
+
+/* Liste par mois */
+.list { padding-block: 0.5rem 2rem; }
+.count { color: var(--muted); margin: 0.5rem 0 1rem; }
+.month { margin-top: 1.75rem; }
+.month h3 {
+  margin: 0 0 0.25rem;
+  font: 600 1.6rem/1.1 var(--display);
+  padding-bottom: 0.35rem; border-bottom: 2px solid var(--ink);
+}
+.month h3::first-letter { text-transform: uppercase; }
+.event {
+  display: grid;
+  grid-template-columns: 7rem 9.5rem minmax(0, 1fr) 8.5rem 9rem;
+  gap: 0.25rem 1.25rem;
+  padding: 0.9rem 0; border-bottom: 1px solid var(--line);
+}
+.event__date { font: 600 1.1rem/1.2 var(--display); font-variant-numeric: tabular-nums; }
+.event__place { font: 600 1.1rem/1.2 var(--display); overflow-wrap: anywhere; }
+.event__name { font-weight: 600; overflow-wrap: anywhere; }
+.event__meta { margin: 0.15rem 0 0; color: var(--muted); font-size: 0.9rem; }
+.event__access { font-size: 0.92rem; }
+.event__deadline { display: block; margin-top: 0.2rem; color: var(--alert); font-size: 0.85rem; }
+.event__cost { text-align: right; }
+.event__cost strong { font: 600 1.2rem/1.1 var(--display); }
+.event__cost small { display: block; color: var(--muted); font-size: 0.82rem; line-height: 1.35; }
+.tag {
+  display: inline-block; margin-top: 0.3rem; padding: 0.05rem 0.45rem;
+  border-radius: 4px; font-size: 0.78rem; font-weight: 600;
+  background: #E6F0F6; color: var(--sea);
+}
+.tag--check { background: #FDF0DC; color: var(--alert); }
+.empty { padding: 2rem 0; color: var(--muted); }
+
+.notes {
+  padding-block: 1.5rem 3rem; border-top: 1px solid var(--line);
+  color: var(--muted); font-size: 0.9rem;
+}
+.notes p { max-width: 70ch; }
+
+/* Mobile : chaque hackathon devient un bloc empilé */
+@media screen and (max-width: 760px) {
+  .board__row { grid-template-columns: 5.5rem 1fr; }
+  .board__name { grid-column: 1 / -1; }
+  .board__cost { grid-column: 1 / -1; text-align: left; }
+  .event { grid-template-columns: 7.5rem 1fr; }
+  .event__body, .event__access, .event__cost { grid-column: 1 / -1; }
+  .event__cost { text-align: left; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; transition: none !important; }
+}
+
+/* Impression : la sélection en cours, sans les commandes */
+@media print {
+  @page { size: A4 landscape; margin: 12mm; }
+  body { background: #fff; font-size: 9.5pt; }
+  .board, .tools, .status { display: none; }
+  .top__inner { padding-block: 0 4mm; }
+  h1 { font-size: 22pt; }
+  .month { break-inside: auto; margin-top: 5mm; }
+  .month h3 { font-size: 14pt; break-after: avoid; }
+  .event { break-inside: avoid; padding: 2mm 0; grid-template-columns: 22mm 30mm 1fr 32mm 34mm; }
+  a { color: var(--ink); text-decoration: none; }
+  .notes { border: 0; padding-top: 4mm; font-size: 8pt; }
+}
