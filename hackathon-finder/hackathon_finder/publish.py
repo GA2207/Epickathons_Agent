@@ -65,6 +65,8 @@ def push(token: str) -> None:
         env = {**os.environ, "GIT_ASKPASS": str(askpass), "EPICKATHONS_TOKEN": token,
                "GIT_TERMINAL_PROMPT": "0"}
         git("push", https_remote(), "HEAD:main", env=env)
+    # Le push passe par l'adresse HTTPS : on aligne la référence locale d'origin/main.
+    git("update-ref", "refs/remotes/origin/main", "HEAD")
 
 
 def publish(settings, do_push: bool = True) -> str:
