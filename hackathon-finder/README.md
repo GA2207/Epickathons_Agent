@@ -4,6 +4,9 @@ Prototype d'agent IA qui recense **les hackathons organisés en France**, vérif
 sur les sites officiels et estime le **coût d'un déplacement depuis Epitech Nice**.
 Il tourne seul chaque semaine et envoie un résumé sur Telegram et par mail.
 
+**Page web : [epickathons.vercel.app](https://epickathons.vercel.app)** (protégée par mot de passe,
+identifiant au choix).
+
 > Projet réalisé dans le cadre d'une mission confiée par Epitech Nice : trouver les hackathons
 > auxquels les étudiants peuvent participer, avec une prise en charge du transport et de l'hôtel.
 
@@ -32,6 +35,10 @@ Chaque lundi à 8 h, une seule commande enchaîne six étapes :
 - **Conditions d'accès.** Chaque fiche indique : ouvert à tous, étudiants, master/doctorat seulement,
   professionnels, ou non précisé. Les hackathons **réservés à une autre école sont masqués**
   (jamais supprimés), seulement si une phrase de la page le prouve.
+- **Hackathons en ligne.** Gardés seulement si une phrase de la page prouve que l'organisateur
+  est en France ; sinon ils sont masqués automatiquement (et réaffichés si la preuve apparaît).
+- **Fiches sans page officielle.** Après 2 recherches infructueuses, une nouvelle tentative
+  toutes les 4 semaines seulement, pour ne pas payer chaque semaine la même recherche.
 - **Respect des sites.** `robots.txt` respecté, 2 secondes entre deux requêtes sur un même site,
   aucun contournement des refus (403) ; LinkedIn, Facebook, X, etc. exclus.
 
@@ -51,7 +58,7 @@ Tous les paramètres se règlent dans `.env`.
 
 ## Page web
 
-**https://epickathons.vercel.app** — protégée par mot de passe (identifiant au choix).
+**[https://epickathons.vercel.app](https://epickathons.vercel.app)** — protégée par mot de passe (identifiant au choix).
 
 - Liste des hackathons à venir groupée par mois, panneau « Prochains départs depuis Nice ».
 - Filtres : recherche, accès, sur place / en ligne, coût maximum, vérifiés seulement.
@@ -173,7 +180,8 @@ data/
 - **Coûts approximatifs**, voir plus haut.
 - **Doublons renommés.** Un même événement peut revenir sous un nouveau nom ; il est alors signalé
   dans le résumé, pas fusionné automatiquement.
-- **Dépend du PC** : il doit être allumé et la session ouverte pour la collecte du lundi.
+- **Dépend du PC** : il doit être allumé le lundi (la session n'a pas besoin d'être ouverte grâce à
+  `loginctl enable-linger` ; s'il est éteint, la collecte part au démarrage suivant).
 
 ## Prochaines étapes
 

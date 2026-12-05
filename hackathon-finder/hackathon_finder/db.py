@@ -61,7 +61,9 @@ _NEW_COLUMNS = {
     "eligibility": "TEXT NOT NULL DEFAULT 'unknown'",
     "eligibility_quote": "TEXT",
     "reserved_for": "TEXT",
-    "hidden_reason": "TEXT",            # masquée à la main : la fiche reste en base
+    "hidden_reason": "TEXT",            # masquée (à la main ou par règle) : la fiche reste en base
+    "verify_attempts": "INTEGER NOT NULL DEFAULT 0",
+    "last_verify_attempt": "TEXT",
 }
 
 
