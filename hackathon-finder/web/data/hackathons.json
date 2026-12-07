@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-05T12:27:10",
+ "generated_at": "2026-12-07T08:29:32",
  "campus": "Epitech Nice",
  "cost_note": "Estimation par personne, hors repas et inscription ; pas un prix de billet.",
  "last_run": {
-  "started_at": "2026-12-04T17:07:26",
-  "finished_at": "2026-12-04T17:34:08",
+  "started_at": "2026-12-07T08:04:55",
+  "finished_at": "2026-12-07T08:29:32",
   "status": "ok"
  },
- "hidden_count": 17,
+ "hidden_count": 20,
  "events": [
   {
    "id": 64,
@@ -38,112 +38,6 @@
     "total": 0,
     "hours": 0.0,
     "train_alternative": null
-   }
-  },
-  {
-   "id": 21,
-   "name": "Ahead of Time: A Hackathon by Mistral and ClickHouse",
-   "url": "https://hackathonhub.eu/events/ahead-of-time-a-hackathon-by-mistral-and-clickhouse-paris-2026",
-   "official_url": "https://luma.com/clickh-mistral-hack-paris",
-   "start_date": "2026-12-05",
-   "end_date": "2026-12-05",
-   "registration_deadline": null,
-   "city": "Paris",
-   "event_format": "onsite",
-   "eligibility": "unknown",
-   "eligibility_quote": null,
-   "registration_fee": 0.0,
-   "theme": "IA agentique et prévision",
-   "description": "Hackathon IA d'une journée organisé par Mistral et ClickHouse à Paris, pour construire des agents qui prévoient des événements et proposent des actions.",
-   "verification": "verified",
-   "first_seen": "2026-12-02T09:53:21",
-   "sources": [
-    "https://hackathonhub.eu/hackathons/france",
-    "https://hackathonhub.eu/events/ahead-of-time-a-hackathon-by-mistral-and-clickhouse-paris-2026",
-    "https://hackathonhub.eu/hackathons/ai",
-    "https://luma.com/clickh-mistral-hack-paris",
-    "https://hackathonhub.eu/hackathons/open-source",
-    "https://hackathonhub.eu/hackathons/paris",
-    "https://allai.events/events/country/france?page=3",
-    "https://allai.events/event/ahead-of-time-a-hackathon-by-mistral-and-clickhouse",
-    "https://www.hackathonradar.com/database/hackathon/ahead-of-time-a-hackathon-by-mistral-and-clickhouse-2026",
-    "https://allai.events/event/generathon-4--make-the-gift-viral",
-    "https://allai.events/events/country/france"
-   ],
-   "cost_from_campus": {
-    "mode": "plane",
-    "transport": 165,
-    "nights": 1,
-    "hotel": 140,
-    "total": 305,
-    "hours": 4.5,
-    "train_alternative": 180
-   }
-  },
-  {
-   "id": 54,
-   "name": "La Vibe Coding Arena revient pour un deuxième round !",
-   "url": "https://openagenda.com/euratechnologies/events/50711997_la-vibe-coding-arena-revient-pour-un-deuxieme-round",
-   "official_url": "https://vca.euratechnologies.com/",
-   "start_date": "2026-12-05",
-   "end_date": "2026-12-06",
-   "registration_deadline": null,
-   "city": "Lille",
-   "event_format": "onsite",
-   "eligibility": "everyone",
-   "eligibility_quote": "Public éligible : toute personne physique âgée de 16 ans révolus au premier jour de l'événement (samedi 5 décembre 2026).",
-   "registration_fee": 0.0,
-   "theme": "Vibe coding",
-   "description": "Hackathon gratuit de 32 h à EuraTechnologies : en équipe de 3 à 6, construisez un projet avec l'IA et défendez-le en battle de pitch. 5 000 € de prix.",
-   "verification": "verified",
-   "first_seen": "2026-12-02T12:14:34",
-   "sources": [
-    "https://openagenda.com/en/metropole-europeenne-de-lille/events/50711997_la-vibe-coding-arena-revient-pour-un-deuxieme-round",
-    "https://openagenda.com/euratechnologies/events/50711997_la-vibe-coding-arena-revient-pour-un-deuxieme-round",
-    "https://iahdf.fr/agenda/vibe-coding-arena-ii-hackathon-ia",
-    "https://www.euratechnologies.com/en/blog/events/vibe-coding-arena-ii-ai-hackathon-lille-december-5-6",
-    "https://vca.euratechnologies.com/join"
-   ],
-   "cost_from_campus": {
-    "mode": "plane",
-    "transport": 180,
-    "nights": 2,
-    "hotel": 240,
-    "total": 420,
-    "hours": 4.5,
-    "train_alternative": 190
-   }
-  },
-  {
-   "id": 72,
-   "name": "Generathon #4 · Make The Gift Viral",
-   "url": "https://allai.events/event/generathon-4--make-the-gift-viral",
-   "official_url": "https://luma.com/c9pqew7k",
-   "start_date": "2026-12-06",
-   "end_date": "2026-12-06",
-   "registration_deadline": null,
-   "city": "Paris",
-   "event_format": "onsite",
-   "eligibility": "everyone",
-   "eligibility_quote": "This evening is for everyone curious to see what's possible when you give the sharpest AI Creatives just 24 hours to redefine generative AI.",
-   "registration_fee": 0.0,
-   "theme": "Make The Gift Viral",
-   "description": "24-hour AI creative hackathon held at Hexa in Paris, bringing together around 80 participants.",
-   "verification": "verified",
-   "first_seen": "2026-12-02T17:49:39",
-   "sources": [
-    "https://allai.events/events/country/france?page=3",
-    "https://allai.events/event/generathon-4--make-the-gift-viral",
-    "https://allai.events/events/country/france"
-   ],
-   "cost_from_campus": {
-    "mode": "plane",
-    "transport": 165,
-    "nights": 1,
-    "hotel": 140,
-    "total": 305,
-    "hours": 4.5,
-    "train_alternative": 180
    }
   },
   {
@@ -196,7 +90,10 @@
    "first_seen": "2026-12-04T17:24:28",
    "sources": [
     "https://www.hackathonradar.com/database/hackathon/ai-tinkerers-neo4j-context-connected-2026",
-    "https://paris.aitinkerers.org/p/ai-tinkerers-x-neo4j-context-connected"
+    "https://paris.aitinkerers.org/p/ai-tinkerers-x-neo4j-context-connected",
+    "https://www.hackathonradar.com/discover/paris",
+    "https://www.hackathonradar.com/discover/paris/ai",
+    "https://www.hackathonradar.com/discover/paris/ai/2026"
    ],
    "cost_from_campus": {
     "mode": "plane",
@@ -277,7 +174,7 @@
    "end_date": "2026-12-13",
    "registration_deadline": "2026-11-06",
    "city": "Haguenau",
-   "event_format": "unknown",
+   "event_format": "onsite",
    "eligibility": "students",
    "eligibility_quote": "Les étudiants, ingés et jeunes pro aux profils techniques : hardware, électronique, embarqué, traitement du signal",
    "registration_fee": 0.0,
@@ -287,7 +184,8 @@
    "first_seen": "2026-12-04T17:09:40",
    "sources": [
     "https://adoptai.artefact.com/content/hackathons",
-    "https://luma.com/g5wscsiw"
+    "https://luma.com/g5wscsiw",
+    "https://www.hackathonradar.com/database/hackathon/drone-defense-hackathon-x-regiment-54-2026"
    ],
    "cost_from_campus": {
     "mode": "plane",
@@ -321,7 +219,13 @@
     "https://hackathonhub.eu/hackathons/france",
     "https://hackathonhub.eu/events/paris-ai-hackathon-cybersecurity-edition-paris-2026",
     "https://hackathonhub.eu/hackathons/ai",
-    "https://hackathonhub.eu/hackathons/paris"
+    "https://hackathonhub.eu/hackathons/paris",
+    "https://www.hackathonradar.com/discover/paris",
+    "https://www.hackathonradar.com/database/hackathon/paris-ai-hackathon-2026",
+    "https://www.hackathonradar.com/database/hackathon/paris-ai-hackathon-cybersecurity-edition-2026",
+    "https://www.hackathonradar.com/discover/paris/ai",
+    "https://lu.ma/59bj0lgf",
+    "https://www.hackathonradar.com/discover/paris/ai/2026"
    ],
    "cost_from_campus": {
     "mode": "plane",
@@ -356,7 +260,73 @@
     "https://hackathonhub.eu/hackathons/france",
     "https://hackathonhub.eu/events/hypersphere-hackathon-ai-agents-for-good-toulouse-2026",
     "https://hackathonhub.eu/hackathons/ai",
-    "https://hackathonhub.eu/hackathons/paris"
+    "https://hackathonhub.eu/hackathons/paris",
+    "https://allai.events/events/country/france?page=3"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 170,
+    "nights": 1,
+    "hotel": 120,
+    "total": 290,
+    "hours": 4.5,
+    "train_alternative": 130
+   }
+  },
+  {
+   "id": 88,
+   "name": "Eiffel Founders <> Swanbase Hack 1",
+   "url": "https://hackathonhub.eu/events/eiffel-founders-swanbase-hack-1-paris-2026",
+   "official_url": "https://luma.com/mmwkgh42",
+   "start_date": "2026-12-12",
+   "end_date": "2026-12-12",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": 0.0,
+   "theme": "Longevity and health prevention",
+   "description": "One-day hackathon on longevity and health prevention: teams design startup concepts, build prototypes with Lovable and pitch to an expert jury.",
+   "verification": "verified",
+   "first_seen": "2026-12-07T08:07:34",
+   "sources": [
+    "https://hackathonhub.eu/hackathons/france",
+    "https://hackathonhub.eu/events/eiffel-founders-swanbase-hack-1-paris-2026",
+    "https://hackathonhub.eu/hackathons/ai",
+    "https://hackathonhub.eu/hackathons/paris",
+    "https://www.hackathonradar.com/database/hackathon/eiffel-founders-swanbase-hack-1-2026",
+    "https://lu.ma/mmwkgh42"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 1,
+    "hotel": 140,
+    "total": 305,
+    "hours": 4.5,
+    "train_alternative": 180
+   }
+  },
+  {
+   "id": 98,
+   "name": "Hypersphère Hackathon: Building for Good",
+   "url": "https://www.hackathonradar.com/database/hackathon/hypersphere-hackathon-building-for-good-2026",
+   "official_url": null,
+   "start_date": "2026-12-12",
+   "end_date": "2026-12-12",
+   "registration_deadline": null,
+   "city": "Toulouse",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": null,
+   "theme": "Building for Good",
+   "description": "Hackathon d'une journée à Toulouse (The Social Hub) pour résoudre des problèmes concrets avec la plateforme Lovable, avec prix en argent à la clé.",
+   "verification": "to_check",
+   "first_seen": "2026-12-07T08:21:18",
+   "sources": [
+    "https://www.hackathonradar.com/database/hackathon/hypersphere-hackathon-building-for-good-2026"
    ],
    "cost_from_campus": {
     "mode": "plane",
@@ -401,6 +371,38 @@
     "total": 18,
     "hours": 0.8,
     "train_alternative": null
+   }
+  },
+  {
+   "id": 89,
+   "name": "Pixel to Planet: STEM Hackathon for Girls in Paris",
+   "url": "https://hackathonhub.eu/events/pixel-to-planet-stem-hackathon-pour-les-filles-a-paris-paris-2026",
+   "official_url": null,
+   "start_date": "2026-12-16",
+   "end_date": "2026-12-17",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": 0.0,
+   "theme": "STEM, circular economy and gaming",
+   "description": "Two-day STEM hackathon on how creativity, technology and circular economy can transform the future of gaming, with workshops and site visits.",
+   "verification": "to_check",
+   "first_seen": "2026-12-07T08:07:34",
+   "sources": [
+    "https://hackathonhub.eu/hackathons/france",
+    "https://hackathonhub.eu/events/pixel-to-planet-stem-hackathon-pour-les-filles-a-paris-paris-2026",
+    "https://hackathonhub.eu/hackathons/paris"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 2,
+    "hotel": 280,
+    "total": 445,
+    "hours": 4.5,
+    "train_alternative": 180
    }
   },
   {
@@ -504,6 +506,110 @@
    }
   },
   {
+   "id": 90,
+   "name": "Applied AI Hackathon",
+   "url": "https://hackathonhub.eu/events/applied-ai-hackathon-paris-2027",
+   "official_url": "https://luma.com/mistral-jqs5",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-16",
+   "registration_deadline": "2026-12-24",
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "advanced_only",
+   "eligibility_quote": "M1/M2 students or young graduates looking for an entry-level internship",
+   "registration_fee": 0.0,
+   "theme": "Applied AI",
+   "description": "One-day coding event hosted by Mistral where about 50 selected developers build an AI solution to a customer challenge and present a live demo.",
+   "verification": "verified",
+   "first_seen": "2026-12-07T08:07:34",
+   "sources": [
+    "https://hackathonhub.eu/hackathons/france",
+    "https://hackathonhub.eu/events/applied-ai-hackathon-paris-2027",
+    "https://hackathonhub.eu/hackathons/ai",
+    "https://hackathonhub.eu/hackathons/2027",
+    "https://www.hackathonradar.com/discover/paris",
+    "https://hackathonhub.eu/hackathons/paris",
+    "https://www.hackathonradar.com/discover/paris/2027",
+    "https://www.hackathonradar.com/discover/paris/ai",
+    "https://www.hackathonradar.com/discover/paris/ai/2027"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 1,
+    "hotel": 140,
+    "total": 305,
+    "hours": 4.5,
+    "train_alternative": 180
+   }
+  },
+  {
+   "id": 91,
+   "name": "Buildathon Paris by MongoDB & HYPE",
+   "url": "https://hackathonhub.eu/events/buildathon-paris-by-mongodb-hype-paris-2027",
+   "official_url": "https://luma.com/buildathonparis",
+   "start_date": "2027-01-25",
+   "end_date": "2027-01-25",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": null,
+   "theme": "Developer tools and startups",
+   "description": "Evening of hands-on co-working for builders and startup founders, with MongoDB developer tools, startup credits and live demos of what teams built.",
+   "verification": "verified",
+   "first_seen": "2026-12-07T08:07:34",
+   "sources": [
+    "https://hackathonhub.eu/hackathons/france",
+    "https://hackathonhub.eu/events/buildathon-paris-by-mongodb-hype-paris-2027",
+    "https://hackathonhub.eu/hackathons/ai",
+    "https://www.hackathonradar.com/discover/paris",
+    "https://hackathonhub.eu/hackathons/paris",
+    "https://www.hackathonradar.com/discover/paris/2027",
+    "https://luma.com/buildathonparis"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 1,
+    "hotel": 140,
+    "total": 305,
+    "hours": 4.5,
+    "train_alternative": 180
+   }
+  },
+  {
+   "id": 94,
+   "name": "Hackathon découverte gratuit en ligne",
+   "url": "https://www.solutiontransition.fr/hackathon-decouverte-gratuit",
+   "official_url": "https://www.solutiontransition.fr/hackathon-decouverte-gratuit",
+   "start_date": "2027-01-29",
+   "end_date": "2027-01-29",
+   "registration_deadline": null,
+   "city": null,
+   "event_format": "online",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": 0.0,
+   "theme": "Intelligence collective et design thinking sur une problématique interne",
+   "description": "Session découverte gratuite d'une matinée (9 h à 12 h 30) en visioconférence, organisée par Solution Transition (Montpellier), utilisant la méthode Big Bloom : empathie, idéation, prototypage et pitch. Places limitées.",
+   "verification": "verified",
+   "first_seen": "2026-12-07T08:10:08",
+   "sources": [
+    "https://www.solutiontransition.fr/hackathon-decouverte-gratuit"
+   ],
+   "cost_from_campus": {
+    "mode": "online",
+    "transport": 0,
+    "nights": 0,
+    "hotel": 0,
+    "total": 0,
+    "hours": 0.0,
+    "train_alternative": null
+   }
+  },
+  {
    "id": 26,
    "name": "Hackathon Physical AI, Positive Impact Project 2027",
    "url": "https://amje.fr/pip",
@@ -522,7 +628,39 @@
    "first_seen": "2026-12-02T09:56:19",
    "sources": [
     "https://allai.events/event/hackathon-physical-ai-positive-impact-project-2027",
-    "https://amje.fr/pip"
+    "https://amje.fr/pip",
+    "https://allai.events/events/country/france?page=5"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 1,
+    "hotel": 140,
+    "total": 305,
+    "hours": 4.5,
+    "train_alternative": 180
+   }
+  },
+  {
+   "id": 97,
+   "name": "Hackathon Physical AI 2027",
+   "url": "https://agentconfs.com/events/hackathon-physical-ai-2027",
+   "official_url": null,
+   "start_date": "2027-02-04",
+   "end_date": "2027-02-04",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": null,
+   "theme": "Physical AI",
+   "description": "Hackathon Physical AI à Paris le 4 février 2027, avec une dotation de 10 000 €.",
+   "verification": "to_check",
+   "first_seen": "2026-12-07T08:15:41",
+   "sources": [
+    "https://agentconfs.com/ai-conferences/france",
+    "https://agentconfs.com/events/hackathon-physical-ai-2027"
    ],
    "cost_from_campus": {
     "mode": "plane",
@@ -622,7 +760,8 @@
    "first_seen": "2026-12-02T12:08:54",
    "sources": [
     "https://scientificgamejam.org/fr/",
-    "https://enquetes.univ-lorraine.fr/index.php/463455?lang=fr"
+    "https://enquetes.univ-lorraine.fr/index.php/463455?lang=fr",
+    "https://framaforms.org/scientific-game-jam-grenoble-2027-1796201190"
    ],
    "cost_from_campus": {
     "mode": "train",
@@ -656,7 +795,42 @@
     "https://hackathonhub.eu/events/hacktelier-hetic-3-jours-pour-passer-de-l-idee-au-projet-paris-2027",
     "https://hackathonhub.eu/hackathons/france",
     "https://hackathonhub.eu/hackathons/ai",
-    "https://hackathonhub.eu/hackathons/paris"
+    "https://hackathonhub.eu/hackathons/paris",
+    "https://www.hackathonradar.com/discover/paris",
+    "https://www.hackathonradar.com/discover/paris/2027",
+    "https://www.hackathonradar.com/discover/paris/ai",
+    "https://www.hackathonradar.com/discover/paris/ai/2027"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 3,
+    "hotel": 420,
+    "total": 585,
+    "hours": 4.5,
+    "train_alternative": 180
+   }
+  },
+  {
+   "id": 99,
+   "name": "Hacktelier - HETIC - 3 days to turn ideas into projects",
+   "url": "https://allai.events/event/hacktelier---hetic---3-days-to-turn-ideas-into-projects",
+   "official_url": null,
+   "start_date": "2027-02-16",
+   "end_date": "2027-02-18",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": null,
+   "theme": null,
+   "description": "Événement hors ligne de trois jours organisé par HETIC à Paris pour transformer des idées en projets concrets.",
+   "verification": "to_check",
+   "first_seen": "2026-12-07T08:21:41",
+   "sources": [
+    "https://allai.events/events/country/france?page=5",
+    "https://allai.events/event/hacktelier---hetic---3-days-to-turn-ideas-into-projects"
    ],
    "cost_from_campus": {
     "mode": "plane",
@@ -759,7 +933,9 @@
    "verification": "verified",
    "first_seen": "2026-12-02T09:52:13",
    "sources": [
-    "https://www.univ-gustave-eiffel.fr/en/international/european-hackathon"
+    "https://www.univ-gustave-eiffel.fr/en/international/european-hackathon",
+    "https://www.hackathonradar.com/discover/paris",
+    "https://www.hackathonradar.com/discover/paris/2027"
    ],
    "cost_from_campus": {
     "mode": "plane",
