@@ -1,218 +1,14 @@
 {
- "generated_at": "2026-12-14T19:06:07",
+ "generated_at": "2026-12-24T19:42:08",
  "campus": "Epitech Nice",
  "cost_note": "Estimation par personne, hors repas et inscription ; pas un prix de billet.",
  "last_run": {
-  "started_at": "2026-12-14T18:27:49",
-  "finished_at": "2026-12-14T19:05:59",
-  "status": "ok"
+  "started_at": "2026-12-24T18:56:19",
+  "finished_at": "2026-12-24T19:42:06",
+  "status": "warning"
  },
- "hidden_count": 32,
+ "hidden_count": 41,
  "events": [
-  {
-   "id": 64,
-   "name": "AI Agents for Founders Challenge — HETIC 2026",
-   "url": "https://allai.events/event/ai-agents-for-founders-challenge--hetic-2026",
-   "official_url": "https://ai-agents-founders-hetic-26.devpost.com/",
-   "start_date": "2026-11-16",
-   "end_date": "2026-12-18",
-   "registration_deadline": null,
-   "city": null,
-   "event_format": "online",
-   "eligibility": "students",
-   "eligibility_quote": "Higher-education students aged 18 or over, worldwide, in teams of 2 to 4.",
-   "registration_fee": 0.0,
-   "theme": "Agents IA pour fondateurs",
-   "description": "Hackathon en ligne organisé par HETIC, invitant les équipes à développer des agents IA pour les fondateurs, avec une date finale le 18 décembre 2026.",
-   "verification": "verified",
-   "first_seen": "2026-12-02T17:46:49",
-   "sources": [
-    "https://allai.events/events/type/hackathon",
-    "https://allai.events/event/ai-agents-for-founders-challenge--hetic-2026"
-   ],
-   "cost_from_campus": {
-    "mode": "online",
-    "transport": 0,
-    "nights": 0,
-    "hotel": 0,
-    "total": 0,
-    "hours": 0.0,
-    "train_alternative": null
-   }
-  },
-  {
-   "id": 127,
-   "name": "Le rendez-vous des AI Builders #14 — hosted by ever-T | Groupe Wold",
-   "url": "https://createwith.com/event/paris-le-rendez-vous-des-ai-builders-14-hosted-by-ever-t-groupe-wo-dec-2026",
-   "official_url": null,
-   "start_date": "2026-12-14",
-   "end_date": "2026-12-14",
-   "registration_deadline": null,
-   "city": "Paris",
-   "event_format": "onsite",
-   "eligibility": "unknown",
-   "eligibility_quote": null,
-   "registration_fee": null,
-   "theme": "IA générative, création de produits IA",
-   "description": "Mini-hackathon organisé par AI FIRST chez ever-T | Group Wold : construire un produit IA fonctionnel à partir d'un brief commun, ouvert aux profils techniques et non techniques.",
-   "verification": "to_check",
-   "first_seen": "2026-12-14T18:41:10",
-   "sources": [
-    "https://createwith.com/cities/paris",
-    "https://createwith.com/event/paris-le-rendez-vous-des-ai-builders-14-hosted-by-ever-t-groupe-wo-dec-2026",
-    "https://www.hackathonmaxxing.com/france",
-    "https://www.hackathonmaxxing.com/event/paris-dec14-le-rendez"
-   ],
-   "cost_from_campus": {
-    "mode": "plane",
-    "transport": 165,
-    "nights": 1,
-    "hotel": 140,
-    "total": 305,
-    "hours": 4.5,
-    "train_alternative": 180
-   }
-  },
-  {
-   "id": 103,
-   "name": "Meet Manus 2.0: Hackathon | Villejuif",
-   "url": "https://www.hackathonmaxxing.com/event/paris-dec15-meet-manus",
-   "official_url": null,
-   "start_date": "2026-12-15",
-   "end_date": "2026-12-16",
-   "registration_deadline": null,
-   "city": "Villejuif",
-   "event_format": "onsite",
-   "eligibility": "unknown",
-   "eligibility_quote": null,
-   "registration_fee": 0.0,
-   "theme": null,
-   "description": "Hackathon IA sur deux jours à l'Efrei de Villejuif, organisé par Maxime Vidal.",
-   "verification": "to_check",
-   "first_seen": "2026-12-14T18:30:39",
-   "sources": [
-    "https://www.hackathonmaxxing.com/paris",
-    "https://www.hackathonmaxxing.com/event/paris-dec15-meet-manus",
-    "https://www.hackathonmaxxing.com/paris?kind=hackathon"
-   ],
-   "cost_from_campus": {
-    "mode": "plane",
-    "transport": 165,
-    "nights": 2,
-    "hotel": 180,
-    "total": 345,
-    "hours": 4.5,
-    "train_alternative": 180
-   }
-  },
-  {
-   "id": 24,
-   "name": "NextGen Hackathon",
-   "url": "https://nextgenhackathon.com/",
-   "official_url": "https://nextgenhackathon.com/",
-   "start_date": "2026-12-16",
-   "end_date": "2026-12-18",
-   "registration_deadline": null,
-   "city": "Sophia Antipolis",
-   "event_format": "onsite",
-   "eligibility": "everyone",
-   "eligibility_quote": "Qui peut participer ? Développeurs Designers Fondateurs Passionnés d’IA Débutants motivés",
-   "registration_fee": 0.0,
-   "theme": "Développement durable, Biotechnologie & Santé, Mobile & Intelligence Artificielle, Outils pour startups",
-   "description": "Hackathon international de 48 heures organisé avec l'Université Côte d'Azur sur la Côte d'Azur, avec mentorat, experts thématiques, grand prix de 10 000 € et billets pour Riviera DEV 2027. Les étudiants sont explicitement visés.",
-   "verification": "verified",
-   "first_seen": "2026-12-02T09:54:35",
-   "sources": [
-    "https://nextgenhackathon.com/",
-    "https://hackathonhub.eu/hackathons/france",
-    "https://hackathonhub.eu/events/nextgen-hackathon-nice-2026",
-    "https://nextgenhackathon.com/dec-2026",
-    "https://hackathonhub.eu/hackathons/ai",
-    "https://hackathonhub.eu/hackathons/paris",
-    "https://www.hackathonradar.com/database/hackathon/nextgen-hackathon-2026-d9ce"
-   ],
-   "cost_from_campus": {
-    "mode": "local",
-    "transport": 18,
-    "nights": 0,
-    "hotel": 0,
-    "total": 18,
-    "hours": 0.8,
-    "train_alternative": null
-   }
-  },
-  {
-   "id": 89,
-   "name": "Pixel to Planet: STEM Hackathon for Girls in Paris",
-   "url": "https://hackathonhub.eu/events/pixel-to-planet-stem-hackathon-pour-les-filles-a-paris-paris-2026",
-   "official_url": null,
-   "start_date": "2026-12-16",
-   "end_date": "2026-12-17",
-   "registration_deadline": null,
-   "city": "Paris",
-   "event_format": "onsite",
-   "eligibility": "unknown",
-   "eligibility_quote": null,
-   "registration_fee": 0.0,
-   "theme": "STEM, circular economy and gaming",
-   "description": "Two-day STEM hackathon on how creativity, technology and circular economy can transform the future of gaming, with workshops and site visits.",
-   "verification": "to_check",
-   "first_seen": "2026-12-07T08:07:34",
-   "sources": [
-    "https://hackathonhub.eu/hackathons/france",
-    "https://hackathonhub.eu/events/pixel-to-planet-stem-hackathon-pour-les-filles-a-paris-paris-2026",
-    "https://hackathonhub.eu/hackathons/paris"
-   ],
-   "cost_from_campus": {
-    "mode": "plane",
-    "transport": 165,
-    "nights": 2,
-    "hotel": 280,
-    "total": 445,
-    "hours": 4.5,
-    "train_alternative": 180
-   }
-  },
-  {
-   "id": 100,
-   "name": "Kaoly Hackathon",
-   "url": "https://hackathonhub.eu/events/kaoly-hackathon-paris-2026",
-   "official_url": "https://luma.com/2iwa7ioo",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-19",
-   "registration_deadline": null,
-   "city": "Paris",
-   "event_format": "onsite",
-   "eligibility": "everyone",
-   "eligibility_quote": "Developers, AI agencies, freelancers, students.",
-   "registration_fee": null,
-   "theme": null,
-   "description": "Compétition d'une journée d'environ 80 builders qui automatisent des goulots d'étranglement métier réels, avec pitch final devant un jury.",
-   "verification": "verified",
-   "first_seen": "2026-12-14T18:29:22",
-   "sources": [
-    "https://hackathonhub.eu/hackathons/france",
-    "https://hackathonhub.eu/events/kaoly-hackathon-paris-2026",
-    "https://www.hackathonmaxxing.com/paris",
-    "https://www.hackathonmaxxing.com/event/paris-dec19-kaoly-hackathon",
-    "https://hackathonhub.eu/hackathons/paris",
-    "https://hackathonhub.eu/hackathons/ai",
-    "https://www.hackathonmaxxing.com/paris?kind=hackathon",
-    "https://www.hackathonmaxxing.com/france",
-    "https://www.hackathonradar.com/database/hackathon/kaoly-hackathon-2026",
-    "https://lu.ma/2iwa7ioo",
-    "https://luma.com/2iwa7ioo"
-   ],
-   "cost_from_campus": {
-    "mode": "plane",
-    "transport": 165,
-    "nights": 1,
-    "hotel": 140,
-    "total": 305,
-    "hours": 4.5,
-    "train_alternative": 180
-   }
-  },
   {
    "id": 131,
    "name": "HackerX - Lyon (AI) - Employer Ticket - 12/28",
@@ -232,7 +28,8 @@
    "first_seen": "2026-12-14T18:45:29",
    "sources": [
     "https://www.eventbrite.fr/d/france--lyon/hackathon/",
-    "https://www.eventbrite.com/e/hackerx-lyon-ai-employer-ticket-1228-tickets-1980432549066?aff=ebdssbdestsearch"
+    "https://www.eventbrite.com/e/hackerx-lyon-ai-employer-ticket-1228-tickets-1980432549066?aff=ebdssbdestsearch",
+    "https://www.eventbrite.fr/d/france--lyon/tech-hackathon/"
    ],
    "cost_from_campus": {
     "mode": "train",
@@ -289,7 +86,7 @@
    "id": 105,
    "name": "Generathon #5 · New Year, New You",
    "url": "https://www.hackathonmaxxing.com/event/paris-jan9-generathon-new",
-   "official_url": null,
+   "official_url": "https://luma.com/rixify8p",
    "start_date": "2027-01-09",
    "end_date": "2027-01-10",
    "registration_deadline": null,
@@ -297,15 +94,17 @@
    "event_format": "onsite",
    "eligibility": "unknown",
    "eligibility_quote": null,
-   "registration_fee": 0.0,
+   "registration_fee": null,
    "theme": "Création IA (films et publicités)",
    "description": "Hackathon de 24 heures où des créatifs IA transforment des résolutions du Nouvel An en courts métrages et publicités, présentés lors d'une Demo Night.",
-   "verification": "to_check",
+   "verification": "verified",
    "first_seen": "2026-12-14T18:30:39",
    "sources": [
     "https://www.hackathonmaxxing.com/paris",
     "https://www.hackathonmaxxing.com/event/paris-jan9-generathon-new",
-    "https://www.hackathonmaxxing.com/france"
+    "https://www.hackathonmaxxing.com/france",
+    "https://superpowerdaily.com/events/cities/paris-france",
+    "https://superpowerdaily.com/events/demo-night-generathon-5-new-year-new-you-0791a5a2-04c5-44f8-8e23-158e5bda36a5"
    ],
    "cost_from_campus": {
     "mode": "plane",
@@ -315,6 +114,36 @@
     "total": 445,
     "hours": 4.5,
     "train_alternative": 180
+   }
+  },
+  {
+   "id": 148,
+   "name": "Hackathon IA & conseil",
+   "url": "https://oazis.app/evenements/hackathon-ia-conseil",
+   "official_url": null,
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "registration_deadline": null,
+   "city": "Gif-sur-Yvette",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": 0.0,
+   "theme": "IA et conseil",
+   "description": "Hackathon organisé par CentraleSupélec sur ses campus de Gif, Rennes et Metz : par équipes de 4, une journée pour résoudre un cas de cabinet de conseil, avec finale à Paris. Plus de 4000 € de récompenses, repas offerts.",
+   "verification": "to_check",
+   "first_seen": "2026-12-22T23:17:07",
+   "sources": [
+    "https://oazis.app/evenements/hackathon-ia-conseil"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 172,
+    "nights": 1,
+    "hotel": 90,
+    "total": 262,
+    "hours": 5.1,
+    "train_alternative": 187
    }
   },
   {
@@ -359,7 +188,7 @@
    "event_format": "onsite",
    "eligibility": "students",
    "eligibility_quote": "Open to students from Sciences Po, HEC, ESCP, EDHEC, ESSEC, INSEAD, Grand Paris Mosaïque and more+.",
-   "registration_fee": null,
+   "registration_fee": 0.0,
    "theme": "Intelligence artificielle et finance",
    "description": "Hackathon de deux jours sur le campus de Sciences Po à Paris, à l'intersection de l'IA et des technologies financières.",
    "verification": "verified",
@@ -373,7 +202,15 @@
     "https://hackathonhub.eu/hackathons/ai",
     "https://hackathonhub.eu/hackathons/2027",
     "https://www.hackathonmaxxing.com/paris?kind=hackathon",
-    "https://luma.com/er4gz5q5"
+    "https://luma.com/er4gz5q5",
+    "https://hackathonhub.eu/",
+    "https://bondcommunity.ai/hackathons/paris",
+    "https://superpowerdaily.com/events/ai-x-finance-sciences-po-paris-hackathon-95ea368e-dd28-44fe-9b69-7a800b65c7a3",
+    "https://www.sciencespo.fr/fr/evenements/ai-x-finance-sciences-po-paris-hackathon/",
+    "https://www.genial-agency.com/fr/ressources/evenements-ia/sciences-po-ai-finance-brand-sprint-january-2027",
+    "https://www.hackathonradar.com/discover/country/france",
+    "https://superpowerdaily.com/events/cities/paris-france",
+    "https://www.hackathonradar.com/discover/paris"
    ],
    "cost_from_campus": {
     "mode": "plane",
@@ -381,6 +218,40 @@
     "nights": 2,
     "hotel": 280,
     "total": 445,
+    "hours": 4.5,
+    "train_alternative": 180
+   }
+  },
+  {
+   "id": 147,
+   "name": "Hackathon \"Imagine ton projet à impact\" !",
+   "url": "https://www.eventbrite.fr/e/billets-hackathon-imagine-ton-projet-a-impact-1979308410738?aff=ebdssbdestsearch",
+   "official_url": "https://www.eventbrite.fr/e/billets-hackathon-imagine-ton-projet-a-impact-1979308410738?aff=ebdssbdestsearch",
+   "start_date": "2027-01-12",
+   "end_date": "2027-01-12",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": null,
+   "theme": null,
+   "description": "Vivre l'expérience de la création d'un projet de A à Z et repartir avec des clés du travail en mode projet.",
+   "verification": "to_check",
+   "first_seen": "2026-12-22T15:50:25",
+   "sources": [
+    "https://www.eventbrite.com/d/france--paris/hackathon/",
+    "https://www.eventbrite.fr/e/billets-hackathon-imagine-ton-projet-a-impact-1979308410738?aff=ebdssbdestsearch",
+    "https://www.hackathonradar.com/discover/country/france",
+    "https://www.hackathonradar.com/discover/paris",
+    "https://www.eventbrite.fr/e/billets-hackathon-imagine-ton-projet-a-impact-2007565302863"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 1,
+    "hotel": 140,
+    "total": 305,
     "hours": 4.5,
     "train_alternative": 180
    }
@@ -409,6 +280,38 @@
     "https://www.lnci.fr/hackathon",
     "https://www.planetegrandesecoles.com/concours-finance-etudiant-hackathon-private-equity",
     "https://www.planetegrandesecoles.com/hackathon-finance-nuits-du-capital-investissement",
+    "https://lnci.fr/",
+    "https://www.lyon-entreprises.com/dirigeant/carnet/les-nuits-du-capital-investissement-lyon-accueillera-un-nouveau-rendez-vous-de-la-finance-en-janvier-2027"
+   ],
+   "cost_from_campus": {
+    "mode": "train",
+    "transport": 120,
+    "nights": 2,
+    "hotel": 240,
+    "total": 360,
+    "hours": 4.6,
+    "train_alternative": null
+   }
+  },
+  {
+   "id": 143,
+   "name": "Les Nuits du Capital Investissement (finale du hackathon national)",
+   "url": "https://lnci.fr/",
+   "official_url": "https://lnci.fr/",
+   "start_date": "2027-01-14",
+   "end_date": "2027-01-15",
+   "registration_deadline": null,
+   "city": "Lyon",
+   "event_format": "onsite",
+   "eligibility": "everyone",
+   "eligibility_quote": "Tables de cinq à six personnes, un thème par table. Ouvert à tous.",
+   "registration_fee": null,
+   "theme": "Capital investissement : imaginer le fonds d'investissement de 2035",
+   "description": "Première édition à Lyon des Nuits du Capital Investissement, avec la finale d'un hackathon national réunissant une centaine d'étudiants sur un cas d'investissement complet. Billets : 20 EUR la journée, 30 EUR les deux jours. Pré-inscription au hackathon sur lnci.fr/hackathon.",
+   "verification": "verified",
+   "first_seen": "2026-12-22T15:48:27",
+   "sources": [
+    "https://www.mondedesgrandesecoles.fr/iae-lyon-junior-conseil-trois-etudiants-creent-les-nuits-du-capital-investissement-et-un-hackathon-national/",
     "https://lnci.fr/"
    ],
    "cost_from_campus": {
@@ -419,6 +322,68 @@
     "total": 360,
     "hours": 4.6,
     "train_alternative": null
+   }
+  },
+  {
+   "id": 144,
+   "name": "Hackathon by Ballad — Nuits du Capital Investissement",
+   "url": "https://aihackclub.com/hackathon/hackathon-by-ballad-nuits-du-capital-investissement-2027-01/",
+   "official_url": "https://lnci.fr/hackathon",
+   "start_date": "2027-01-14",
+   "end_date": "2027-01-15",
+   "registration_deadline": null,
+   "city": "Lyon",
+   "event_format": "onsite",
+   "eligibility": "students",
+   "eligibility_quote": "La compétition étudiante nationale des Nuits du Capital Investissement.",
+   "registration_fee": null,
+   "theme": "Investissement : imaginer le fonds d'investissement de 2035 avec OpenAI",
+   "description": "Hackathon étudiant en partenariat avec OpenAI : une nuit de 24h au Ballad club (Lyon 6e), suivie d'une finale devant un jury de professionnels.",
+   "verification": "verified",
+   "first_seen": "2026-12-22T15:48:54",
+   "sources": [
+    "https://aihackclub.com/lyon/",
+    "https://aihackclub.com/hackathon/hackathon-by-ballad-nuits-du-capital-investissement-2027-01/"
+   ],
+   "cost_from_campus": {
+    "mode": "train",
+    "transport": 120,
+    "nights": 2,
+    "hotel": 240,
+    "total": 360,
+    "hours": 4.6,
+    "train_alternative": null
+   }
+  },
+  {
+   "id": 136,
+   "name": "Week-end Game Jam ! (8 places)",
+   "url": "https://www.hackathonmaxxing.com/event/paris-jan15-week-end",
+   "official_url": "https://www.meetup.com/fr-fr/soiree-game-dev-paris/",
+   "start_date": "2027-01-15",
+   "end_date": "2027-01-17",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": null,
+   "theme": null,
+   "description": "Monthly weekend game jam (Friday evening to Sunday evening) creating a game together, with Unity and C#.",
+   "verification": "to_check",
+   "first_seen": "2026-12-22T00:33:24",
+   "sources": [
+    "https://www.hackathonmaxxing.com/paris",
+    "https://www.hackathonmaxxing.com/event/paris-jan15-week-end"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 3,
+    "hotel": 420,
+    "total": 585,
+    "hours": 4.5,
+    "train_alternative": 180
    }
   },
   {
@@ -453,7 +418,13 @@
     "https://allevents.in/paris/applied-ai-hackathon/4700031205093055",
     "https://luma.com/mistral-jqs5",
     "https://www.hackathonmaxxing.com/paris?kind=hackathon",
-    "https://www.hackathonmaxxing.com/france"
+    "https://www.hackathonmaxxing.com/france",
+    "https://hackathonhub.eu/",
+    "https://bondcommunity.ai/hackathons/paris",
+    "https://www.hackathonradar.com/discover/country/france",
+    "https://superpowerdaily.com/events/cities/paris-france",
+    "https://superpowerdaily.com/events/applied-ai-hackathon-bc4ec23b-460b-463a-aee7-299b8b7e7d93",
+    "https://www.anopenroom.com/paris/fr/events/mistral-applied-ai-hackathon-0116-mxjqihf4"
    ],
    "cost_from_campus": {
     "mode": "plane",
@@ -497,6 +468,41 @@
    }
   },
   {
+   "id": 149,
+   "name": "Grafana & Friends France: Paris Hack Night",
+   "url": "https://hackathonhub.eu/events/grafana-friends-france-paris-hack-night-paris-2027",
+   "official_url": null,
+   "start_date": "2027-01-21",
+   "end_date": "2027-01-21",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": 0.0,
+   "theme": "Plugins Grafana",
+   "description": "Soirée de hack où les participants créent un plugin Grafana avec Claude Code, avec mentors de Grafana Labs.",
+   "verification": "to_check",
+   "first_seen": "2026-12-24T18:57:55",
+   "sources": [
+    "https://hackathonhub.eu/hackathons/france",
+    "https://hackathonhub.eu/events/grafana-friends-france-paris-hack-night-paris-2027",
+    "https://hackathonhub.eu/hackathons/paris",
+    "https://hackathonhub.eu/hackathons/ai",
+    "https://hackathonhub.eu/hackathons/2027",
+    "https://hackathonhub.eu/hackathons/open-source"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 1,
+    "hotel": 140,
+    "total": 305,
+    "hours": 4.5,
+    "train_alternative": 180
+   }
+  },
+  {
    "id": 91,
    "name": "Buildathon Paris by MongoDB & HYPE",
    "url": "https://hackathonhub.eu/events/buildathon-paris-by-mongodb-hype-paris-2027",
@@ -525,7 +531,46 @@
     "https://www.hackathonmaxxing.com/event/paris-jan25-buildathon-paris",
     "https://hackathonhub.eu/hackathons/2027",
     "https://www.hackathonmaxxing.com/paris?kind=hackathon",
-    "https://www.hackathonmaxxing.com/france"
+    "https://www.hackathonmaxxing.com/france",
+    "https://www.hackathonradar.com/discover/country/france"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 1,
+    "hotel": 140,
+    "total": 305,
+    "hours": 4.5,
+    "train_alternative": 180
+   }
+  },
+  {
+   "id": 133,
+   "name": "Shiplog x Customer.io: Customer Lifecycle Hackathon",
+   "url": "https://hackathonhub.eu/events/shiplog-x-customer-io-customer-lifecycle-hackathon-paris-2027",
+   "official_url": null,
+   "start_date": "2027-01-27",
+   "end_date": "2027-01-27",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": 0.0,
+   "theme": "Customer lifecycle campaigns",
+   "description": "One-day hackathon at STATION F building behaviour-based lifecycle campaigns to grow retention.",
+   "verification": "to_check",
+   "first_seen": "2026-12-22T00:31:55",
+   "sources": [
+    "https://hackathonhub.eu/hackathons/france",
+    "https://hackathonhub.eu/events/shiplog-x-customer-io-customer-lifecycle-hackathon-paris-2027",
+    "https://www.hackathonmaxxing.com/paris",
+    "https://www.hackathonmaxxing.com/event/paris-jan27-shiplog-customer",
+    "https://hackathonhub.eu/hackathons/paris",
+    "https://hackathonhub.eu/hackathons/ai",
+    "https://hackathonhub.eu/hackathons/2027",
+    "https://www.hackathonradar.com/discover/country/france",
+    "https://www.hackathonradar.com/discover/paris"
    ],
    "cost_from_campus": {
     "mode": "plane",
@@ -564,6 +609,98 @@
     "hotel": 0,
     "total": 0,
     "hours": 0.0,
+    "train_alternative": null
+   }
+  },
+  {
+   "id": 155,
+   "name": "Global Game Jam Var 2027",
+   "url": "https://globalgamejamvar.fr/rejoignez-nous/",
+   "official_url": "https://globalgamejamvar.fr/",
+   "start_date": "2027-01-29",
+   "end_date": "2027-01-31",
+   "registration_deadline": null,
+   "city": "Toulon",
+   "event_format": "onsite",
+   "eligibility": "everyone",
+   "eligibility_quote": "Ouvert à tous les niveaux",
+   "registration_fee": null,
+   "theme": null,
+   "description": "Global Game Jam de 48 heures à Toulon : création de jeux vidéo en équipe autour d'un thème secret révélé mondialement le 24/01/2027.",
+   "verification": "verified",
+   "first_seen": "2026-12-24T19:04:51",
+   "sources": [
+    "https://globalgamejamvar.fr/",
+    "https://globalgamejamvar.fr/rejoignez-nous/"
+   ],
+   "cost_from_campus": {
+    "mode": "train",
+    "transport": 50,
+    "nights": 2,
+    "hotel": 180,
+    "total": 230,
+    "hours": 1.8,
+    "train_alternative": null
+   }
+  },
+  {
+   "id": 156,
+   "name": "Global Game Jam 2027",
+   "url": "https://enjmin-en.cnam.fr/global-game-jam-2027-1636855.kjsp",
+   "official_url": "https://enjmin-en.cnam.fr/global-game-jam-2027-1636855.kjsp",
+   "start_date": "2027-01-29",
+   "end_date": "2027-01-31",
+   "registration_deadline": "2027-01-25",
+   "city": "Angoulême",
+   "event_format": "hybrid",
+   "eligibility": "everyone",
+   "eligibility_quote": "this event is open to everyone!",
+   "registration_fee": null,
+   "theme": null,
+   "description": "Game jam de 3 jours organisée par Cnam-Enjmin et SO· Games, avec des lieux à Angoulême et Bordeaux (Talence) ainsi qu'une participation à distance via Discord. Ouverte à tous, étudiants compris.",
+   "verification": "verified",
+   "first_seen": "2026-12-24T19:05:07",
+   "sources": [
+    "https://enjmin-en.cnam.fr/global-game-jam-2027-1636855.kjsp"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 237,
+    "nights": 3,
+    "hotel": 270,
+    "total": 507,
+    "hours": 6.3,
+    "train_alternative": 211
+   }
+  },
+  {
+   "id": 173,
+   "name": "BrainHack Marseille 2027",
+   "url": "https://brainhack-marseille.github.io/index.html",
+   "official_url": "https://brainhack-marseille.github.io/index.html",
+   "start_date": "2027-02-03",
+   "end_date": "2027-02-05",
+   "registration_deadline": "2027-01-15",
+   "city": "Marseille",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": null,
+   "theme": "Neurosciences ouvertes",
+   "description": "Hackathon de neurosciences ouvert : tutoriels et conférences le premier jour, puis deux jours de travail sur des projets menés par les participants (codage collaboratif, procédures de recherche, idées avec d'autres groupes).",
+   "verification": "verified",
+   "first_seen": "2026-12-24T19:07:53",
+   "sources": [
+    "https://world-wide.org/workshops/brainhack-marseille-2027-fcb33q68",
+    "https://brainhack-marseille.github.io/index.html"
+   ],
+   "cost_from_campus": {
+    "mode": "train",
+    "transport": 70,
+    "nights": 3,
+    "hotel": 360,
+    "total": 430,
+    "hours": 2.6,
     "train_alternative": null
    }
   },
@@ -651,7 +788,8 @@
     "https://hackathonhub.eu/hackathons/france",
     "https://hackathonhub.eu/events/codex-community-hackathon-tech-fest-grenoble-2027",
     "https://hackathonhub.eu/hackathons/ai",
-    "https://hackathonhub.eu/hackathons/2027"
+    "https://hackathonhub.eu/hackathons/2027",
+    "https://www.hackathonradar.com/discover/country/france"
    ],
    "cost_from_campus": {
     "mode": "train",
@@ -670,7 +808,7 @@
    "official_url": "https://en.unesco-montpellier.org/water4future-students",
    "start_date": "2027-02-10",
    "end_date": "2027-02-12",
-   "registration_deadline": null,
+   "registration_deadline": "2027-01-04",
    "city": "Montpellier",
    "event_format": "hybrid",
    "eligibility": "students",
@@ -688,7 +826,8 @@
     "https://fr.unesco-montpellier.org/evenements",
     "https://forms.gle/7BVdmkPfD4fUtufcA",
     "https://forms.gle/uphibMBc9esSqWjY6",
-    "https://forms.gle/RrjfwRtG67SvZUze6"
+    "https://forms.gle/RrjfwRtG67SvZUze6",
+    "https://www.soli-ways.online/hackathon"
    ],
    "cost_from_campus": {
     "mode": "train",
@@ -698,6 +837,37 @@
     "total": 460,
     "hours": 4.4,
     "train_alternative": null
+   }
+  },
+  {
+   "id": 137,
+   "name": "Hacktelier - HETIC - 2 jours pour découvrir la Cyber",
+   "url": "https://www.hackathonmaxxing.com/event/paris-feb10-hacktelier-hetic",
+   "official_url": null,
+   "start_date": "2027-02-10",
+   "end_date": "2027-02-11",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": 0.0,
+   "theme": "Cybersecurity",
+   "description": "Two-day HETIC hackathon to discover cybersecurity through hands-on team work.",
+   "verification": "to_check",
+   "first_seen": "2026-12-22T00:33:24",
+   "sources": [
+    "https://www.hackathonmaxxing.com/paris",
+    "https://www.hackathonmaxxing.com/event/paris-feb10-hacktelier-hetic"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 2,
+    "hotel": 280,
+    "total": 445,
+    "hours": 4.5,
+    "train_alternative": 180
    }
   },
   {
@@ -750,7 +920,8 @@
    "sources": [
     "https://scientificgamejam.org/fr/",
     "https://enquetes.univ-lorraine.fr/index.php/463455?lang=fr",
-    "https://poirel.nancy.fr/agenda/details-agenda?uuid=eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3"
+    "https://poirel.nancy.fr/agenda/details-agenda?uuid=eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3",
+    "https://oazis.app/evenements/scientific-game-jam-hackathon-jarville-la-malgrange"
    ],
    "cost_from_campus": {
     "mode": "plane",
@@ -820,7 +991,8 @@
     "https://www.hackathonradar.com/discover/paris",
     "https://www.hackathonradar.com/discover/paris/2027",
     "https://www.hackathonradar.com/discover/paris/ai",
-    "https://www.hackathonradar.com/discover/paris/ai/2027"
+    "https://www.hackathonradar.com/discover/paris/ai/2027",
+    "https://bondcommunity.ai/hackathons/paris"
    ],
    "cost_from_campus": {
     "mode": "plane",
@@ -867,23 +1039,88 @@
    "id": 130,
    "name": "Hacktelier - HETIC - 3 jours pour passer de l’idée au projet",
    "url": "https://www.hackathonmaxxing.com/event/paris-feb16-hacktelier-hetic",
-   "official_url": null,
+   "official_url": "https://luma.com/hx1aj1zt",
    "start_date": "2027-02-16",
    "end_date": "2027-02-18",
    "registration_deadline": null,
    "city": "Paris",
    "event_format": "onsite",
-   "eligibility": "unknown",
-   "eligibility_quote": null,
+   "eligibility": "everyone",
+   "eligibility_quote": "Hacktelier s’adresse aux passionnés de plus de 16 ans qui aiment imaginer, tester, apprendre et surtout passer à l’action.",
    "registration_fee": 0.0,
    "theme": "IA / Tech",
    "description": "Hackathon de trois jours organisé par HETIC : les équipes transforment une idée en mini-application IA/Tech, construisent son identité et sa stratégie marketing, puis la présentent à un jury. Ouvert aux passionnés de tech à partir de 16 ans, sans expertise requise.",
-   "verification": "to_check",
+   "verification": "verified",
    "first_seen": "2026-12-14T18:44:38",
    "sources": [
     "https://www.hackathonmaxxing.com/paris?offset=50",
     "https://www.hackathonmaxxing.com/event/paris-feb16-hacktelier-hetic",
-    "https://www.hackathonmaxxing.com/paris?kind=hackathon"
+    "https://www.hackathonmaxxing.com/paris?kind=hackathon",
+    "https://www.hackathonmaxxing.com/paris"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 3,
+    "hotel": 420,
+    "total": 585,
+    "hours": 4.5,
+    "train_alternative": 180
+   }
+  },
+  {
+   "id": 134,
+   "name": "Wehack Hackathon · First Edition in Marseille",
+   "url": "https://hackathonhub.eu/events/hackathon-wehack-premiere-edition-a-marseille-marseille-2027",
+   "official_url": "https://luma.com/ipbm2b0b",
+   "start_date": "2027-02-19",
+   "end_date": "2027-02-20",
+   "registration_deadline": null,
+   "city": "Marseille",
+   "event_format": "onsite",
+   "eligibility": "everyone",
+   "eligibility_quote": "La participation est gratuite , en présentiel et réservée aux 18 ans et plus .",
+   "registration_fee": 0.0,
+   "theme": "developer-tools, social-impact",
+   "description": "Première édition du hackathon Wehack sur le campus Epitech de Marseille, avec équipes pluridisciplinaires et démos finales.",
+   "verification": "verified",
+   "first_seen": "2026-12-22T00:31:55",
+   "sources": [
+    "https://hackathonhub.eu/hackathons/france",
+    "https://hackathonhub.eu/events/hackathon-wehack-premiere-edition-a-marseille-marseille-2027",
+    "https://luma.com/ipbm2b0b",
+    "https://hackathonhub.eu/hackathons/2027"
+   ],
+   "cost_from_campus": {
+    "mode": "train",
+    "transport": 70,
+    "nights": 2,
+    "hotel": 240,
+    "total": 310,
+    "hours": 2.6,
+    "train_alternative": null
+   }
+  },
+  {
+   "id": 138,
+   "name": "Week-end Game Jam ! (8 places)",
+   "url": "https://www.hackathonmaxxing.com/event/paris-feb19-week-end",
+   "official_url": "https://www.meetup.com/fr-fr/soiree-game-dev-paris/",
+   "start_date": "2027-02-19",
+   "end_date": "2027-02-21",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": null,
+   "theme": null,
+   "description": "Monthly weekend game jam in Paris creating a game with Unity and C#.",
+   "verification": "verified",
+   "first_seen": "2026-12-22T00:33:24",
+   "sources": [
+    "https://www.hackathonmaxxing.com/paris",
+    "https://www.hackathonmaxxing.com/event/paris-feb19-week-end"
    ],
    "cost_from_campus": {
     "mode": "plane",
@@ -952,7 +1189,8 @@
     "https://hackathonhub.eu/hackathons/paris",
     "https://musichackspace.org/events/hackathon-paris-march-2027/register",
     "https://hackathonhub.eu/hackathons/2027",
-    "https://musichackspace.org/hackathons"
+    "https://musichackspace.org/hackathons",
+    "https://www.hackathonradar.com/discover/paris"
    ],
    "cost_from_campus": {
     "mode": "plane",
@@ -996,6 +1234,92 @@
    }
   },
   {
+   "id": 174,
+   "name": "European Cyber Cup 2027",
+   "url": "https://www.agenda-tech.com/events/european-cyber-cup-2027",
+   "official_url": "https://european-cybercup.com/",
+   "start_date": "2027-03-09",
+   "end_date": "2027-03-10",
+   "registration_deadline": null,
+   "city": "Lille",
+   "event_format": "onsite",
+   "eligibility": "everyone",
+   "eligibility_quote": "Deux catégories : équipes étudiantes et professionnelles",
+   "registration_fee": null,
+   "theme": "Cybersécurité",
+   "description": "Hackathon cybersécurité à Lille, le 9 mars 2027, sur inscription.",
+   "verification": "verified",
+   "first_seen": "2026-12-24T19:08:20",
+   "sources": [
+    "https://www.agenda-tech.com/categories/cybersecurite",
+    "https://www.agenda-tech.com/events/european-cyber-cup-2027",
+    "https://www.agenda-tech.com/categories/cybersecurite/2027-03",
+    "https://www.agenda-tech.com/en/categories/hackathon",
+    "https://www.agenda-tech.com/en/events/european-cyber-cup-2027"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 180,
+    "nights": 2,
+    "hotel": 240,
+    "total": 420,
+    "hours": 4.5,
+    "train_alternative": 190
+   }
+  },
+  {
+   "id": 142,
+   "name": "Hackathon Santé-Sciences 2027",
+   "url": "https://andcs.org/hackathon-andcs-2027/",
+   "official_url": "https://andcs.org/hackathon-andcs-2027/",
+   "start_date": "2027-03-12",
+   "end_date": "2027-03-14",
+   "registration_deadline": null,
+   "city": null,
+   "event_format": "onsite",
+   "eligibility": "students",
+   "eligibility_quote": "réunissant des équipes pluridisciplinaires étudiantes et jeunes professionnels",
+   "registration_fee": 5.0,
+   "theme": "Santé de la femme et maladies rares",
+   "description": "Hackathon santé de 48 heures à Epitech réunissant des équipes pluridisciplinaires étudiantes et jeunes professionnels, avec deux formats (recherche et innovation) et un pitch final devant un jury, avec jusqu'à 2000 € de prix.",
+   "verification": "verified",
+   "first_seen": "2026-12-22T15:47:51",
+   "sources": [
+    "https://andcs.org/hackathon-andcs-2027/"
+   ],
+   "cost_from_campus": null
+  },
+  {
+   "id": 153,
+   "name": "HackDay 2027 - Grand final",
+   "url": "https://hackday.fr/en/home/",
+   "official_url": "https://hackday.fr/en/home/",
+   "start_date": "2027-03-12",
+   "end_date": "2027-03-13",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "students",
+   "eligibility_quote": "HackDay is the cybersecurity challenge open to higher education and high school students.",
+   "registration_fee": null,
+   "theme": "Cybersecurity",
+   "description": "24-hour non-stop cybersecurity challenge final at ESIEE Paris, open to students of higher education and high school students who qualified through the online stage.",
+   "verification": "verified",
+   "first_seen": "2026-12-24T19:02:49",
+   "sources": [
+    "https://hackday.fr/en/home/"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 2,
+    "hotel": 280,
+    "total": 445,
+    "hours": 4.5,
+    "train_alternative": 180
+   }
+  },
+  {
    "id": 121,
    "name": "Le Grand Hackathon Solidaire",
    "url": "https://www.hackathon-solidaire.fr",
@@ -1014,7 +1338,8 @@
    "first_seen": "2026-12-14T18:34:29",
    "sources": [
     "https://www.hackathon-solidaire.fr/",
-    "https://www.hackathon-solidaire.fr"
+    "https://www.hackathon-solidaire.fr",
+    "https://www.entreprendre-montpellier.com/appels-a-projet/le-grand-hackathon-solidaire-2027"
    ],
    "cost_from_campus": {
     "mode": "train",
@@ -1057,6 +1382,37 @@
    }
   },
   {
+   "id": 177,
+   "name": "Datathon InterHop 2027",
+   "url": "https://www.agenda-tech.com/en/events/datathon-interhop-2027",
+   "official_url": null,
+   "start_date": "2027-03-18",
+   "end_date": "2027-03-19",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "hybrid",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": null,
+   "theme": "Données de santé et outils libres",
+   "description": "Datathon de deux jours à Paris Santé Campus sur les données de santé et les outils libres, avec le CHU de Brest et l'ANS.",
+   "verification": "to_check",
+   "first_seen": "2026-12-24T19:12:44",
+   "sources": [
+    "https://www.agenda-tech.com/en/categories/hackathon",
+    "https://www.agenda-tech.com/en/events/datathon-interhop-2027"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 2,
+    "hotel": 280,
+    "total": 445,
+    "hours": 4.5,
+    "train_alternative": 180
+   }
+  },
+  {
    "id": 7,
    "name": "Hacking Health Camp",
    "url": "https://hackinghealth.camp/en/",
@@ -1085,7 +1441,10 @@
     "https://www.agoris.io/salons/hacking-health-strasbourg",
     "https://hackinghealth.camp",
     "https://hackinghealth.camp/",
-    "https://hackathonhub.eu/hackathons/paris"
+    "https://hackathonhub.eu/hackathons/paris",
+    "https://hackinghealth.camp/hackathon",
+    "https://www.agenda-tech.com/en/events/hacking-health-camp-2027",
+    "https://www.agenda-tech.com/en/categories/hackathon"
    ],
    "cost_from_campus": {
     "mode": "plane",
@@ -1130,6 +1489,99 @@
    }
   },
   {
+   "id": 139,
+   "name": "Week-end Game Jam ! (8 places)",
+   "url": "https://www.hackathonmaxxing.com/event/paris-mar19-week-end",
+   "official_url": "https://www.meetup.com/fr-fr/soiree-game-dev-paris/",
+   "start_date": "2027-03-19",
+   "end_date": "2027-03-21",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "everyone",
+   "eligibility_quote": "ce groupe est également ouvert à ceux qui aimeraient se lancer et qui manquent un peu d'expérience",
+   "registration_fee": null,
+   "theme": "Random themes",
+   "description": "Monthly weekend game jam in Paris for game developers, artists and musicians.",
+   "verification": "verified",
+   "first_seen": "2026-12-22T00:33:24",
+   "sources": [
+    "https://www.hackathonmaxxing.com/paris",
+    "https://www.hackathonmaxxing.com/event/paris-mar19-week-end"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 3,
+    "hotel": 420,
+    "total": 585,
+    "hours": 4.5,
+    "train_alternative": 180
+   }
+  },
+  {
+   "id": 141,
+   "name": "Hacking Legal Paris",
+   "url": "https://paris.hacking-legal.org/",
+   "official_url": "https://www.hacking-legal.org/",
+   "start_date": "2027-03-24",
+   "end_date": "2027-03-25",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "unknown",
+   "eligibility": "everyone",
+   "eligibility_quote": "Students and professionals from across the world team up to build working prototypes for real legal challenges",
+   "registration_fee": null,
+   "theme": null,
+   "description": "Hackathon juridique de 48 heures : apporter un problème juridique récurrent et le résoudre sous forme de prototype.",
+   "verification": "verified",
+   "first_seen": "2026-12-22T15:47:39",
+   "sources": [
+    "https://www.hacking-legal.org/",
+    "https://paris.hacking-legal.org/"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 2,
+    "hotel": 280,
+    "total": 445,
+    "hours": 4.5,
+    "train_alternative": 180
+   }
+  },
+  {
+   "id": 178,
+   "name": "Auvergn'Hack 2027",
+   "url": "https://www.agenda-tech.com/en/events/auvergnhack-2027",
+   "official_url": "https://www.auvergnhack.fr/",
+   "start_date": "2027-03-26",
+   "end_date": "2027-03-26",
+   "registration_deadline": null,
+   "city": "Clermont-Ferrand",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": null,
+   "theme": "Cybersécurité",
+   "description": "3e édition de la journée cybersécurité auvergnate au Le PIC, à Clermont-Ferrand.",
+   "verification": "verified",
+   "first_seen": "2026-12-24T19:12:44",
+   "sources": [
+    "https://www.agenda-tech.com/en/categories/hackathon",
+    "https://www.agenda-tech.com/en/events/auvergnhack-2027"
+   ],
+   "cost_from_campus": {
+    "mode": "train",
+    "transport": 161,
+    "nights": 1,
+    "hotel": 90,
+    "total": 251,
+    "hours": 6.8,
+    "train_alternative": null
+   }
+  },
+  {
    "id": 49,
    "name": "Innovathon Santé Durable 2027",
    "url": "https://www.biotech-sante-bretagne.fr/innovathon-sante-durable-lappel-a-defis-est-lance/",
@@ -1164,7 +1616,7 @@
    "id": 124,
    "name": "ETHGlobal Cannes 2027",
    "url": "https://www.hackathonradar.com/discover/month/april-2027",
-   "official_url": null,
+   "official_url": "https://ethglobal.com/events",
    "start_date": "2027-04-14",
    "end_date": "2027-04-16",
    "registration_deadline": null,
@@ -1173,12 +1625,13 @@
    "eligibility": "unknown",
    "eligibility_quote": null,
    "registration_fee": null,
-   "theme": null,
+   "theme": "Blockchain",
    "description": null,
-   "verification": "to_check",
+   "verification": "verified",
    "first_seen": "2026-12-14T18:36:08",
    "sources": [
-    "https://www.hackathonradar.com/discover/month/april-2027"
+    "https://www.hackathonradar.com/discover/month/april-2027",
+    "https://www.hackathonradar.com/discover/cannes"
    ],
    "cost_from_campus": {
     "mode": "local",
@@ -1222,6 +1675,37 @@
    }
   },
   {
+   "id": 140,
+   "name": "Week-end Game Jam ! (8 places)",
+   "url": "https://www.hackathonmaxxing.com/event/paris-apr16-week-end",
+   "official_url": "https://www.meetup.com/fr-fr/soiree-game-dev-paris/",
+   "start_date": "2027-04-16",
+   "end_date": "2027-04-18",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "unknown",
+   "eligibility_quote": null,
+   "registration_fee": null,
+   "theme": null,
+   "description": "Monthly weekend game jam in Paris creating a game with Unity and C#.",
+   "verification": "verified",
+   "first_seen": "2026-12-22T00:33:24",
+   "sources": [
+    "https://www.hackathonmaxxing.com/paris",
+    "https://www.hackathonmaxxing.com/event/paris-apr16-week-end"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 3,
+    "hotel": 420,
+    "total": 585,
+    "hours": 4.5,
+    "train_alternative": 180
+   }
+  },
+  {
    "id": 129,
    "name": "CanDig'Hathon 2027",
    "url": "https://www.fondationarcad.org/candighathon-2027-lappel-a-projets-est-ouvert/",
@@ -1249,6 +1733,97 @@
     "total": 585,
     "hours": 4.5,
     "train_alternative": 180
+   }
+  },
+  {
+   "id": 179,
+   "name": "Cyber On Board 2027",
+   "url": "https://www.agenda-tech.com/en/events/cyber-on-board-2027",
+   "official_url": "https://www.cyberonboard.org/en",
+   "start_date": "2027-05-25",
+   "end_date": "2027-05-27",
+   "registration_deadline": null,
+   "city": "Hyères",
+   "event_format": "onsite",
+   "eligibility": "companies_only",
+   "eligibility_quote": "This event is strictly reserved for professionals in the field.",
+   "registration_fee": null,
+   "theme": "Cybersécurité des systèmes embarqués",
+   "description": "Événement de cybersécurité des systèmes embarqués sur la Presqu'île de Giens, avec conférences et CTF matériel.",
+   "verification": "verified",
+   "first_seen": "2026-12-24T19:12:44",
+   "sources": [
+    "https://www.agenda-tech.com/en/categories/hackathon",
+    "https://www.agenda-tech.com/en/events/cyber-on-board-2027"
+   ],
+   "cost_from_campus": {
+    "mode": "train",
+    "transport": 57,
+    "nights": 3,
+    "hotel": 270,
+    "total": 327,
+    "hours": 2.5,
+    "train_alternative": null
+   }
+  },
+  {
+   "id": 175,
+   "name": "Hackathon final de l'Open Data University (finale 2026/2027)",
+   "url": "https://www.opendatauniversity.org/finale",
+   "official_url": "https://www.opendatauniversity.org/finale",
+   "start_date": "2027-06-07",
+   "end_date": "2027-06-08",
+   "registration_deadline": null,
+   "city": "Paris",
+   "event_format": "onsite",
+   "eligibility": "students",
+   "eligibility_quote": "La finale réunit les groupes d’élèves ayant proposé les meilleurs travaux reposant sur nos défis lors de l’année scolaire à l’échelle nationale",
+   "registration_fee": null,
+   "theme": "Open data",
+   "description": "Hackathon final à Paris réunissant les groupes d'élèves finalistes de l'Open Data University, qui désignera les gagnants de chaque défi et du grand prix.",
+   "verification": "verified",
+   "first_seen": "2026-12-24T19:09:30",
+   "sources": [
+    "https://www.opendatauniversity.org/finale"
+   ],
+   "cost_from_campus": {
+    "mode": "plane",
+    "transport": 165,
+    "nights": 2,
+    "hotel": 280,
+    "total": 445,
+    "hours": 4.5,
+    "train_alternative": 180
+   }
+  },
+  {
+   "id": 151,
+   "name": "CENTURI Hackathon 2027",
+   "url": "https://centuri-livingsystems.org/hackathon-2027/",
+   "official_url": "https://centuri-livingsystems.org/hackathon-2027/",
+   "start_date": "2027-06-18",
+   "end_date": "2027-06-20",
+   "registration_deadline": null,
+   "city": "Marseille",
+   "event_format": "onsite",
+   "eligibility": "everyone",
+   "eligibility_quote": "The event is open to students, postdocs, developers and researchers interested in applying or improving their coding skills through collaborative projects.",
+   "registration_fee": 60.0,
+   "theme": "Informatique et sciences de la vie (computer vision, deep learning, modélisation, mathématiques appliquées)",
+   "description": "Hackathon de deux jours au Village Club du Soleil à Marseille, centré sur le codage et l'ingénierie à l'interface de l'informatique et des sciences de la vie. 36 participants répartis en 6 projets, hébergement et repas inclus, frais d'inscription de 60 euros avant taxes.",
+   "verification": "verified",
+   "first_seen": "2026-12-24T19:00:50",
+   "sources": [
+    "https://centuri-livingsystems.org/hackathon-2027/"
+   ],
+   "cost_from_campus": {
+    "mode": "train",
+    "transport": 70,
+    "nights": 3,
+    "hotel": 360,
+    "total": 430,
+    "hours": 2.6,
+    "train_alternative": null
    }
   },
   {
@@ -1305,7 +1880,8 @@
    "verification": "verified",
    "first_seen": "2026-12-02T12:03:45",
    "sources": [
-    "https://www.toptransporteurope.com/en/marseille/programme/hackathon-aetl"
+    "https://www.toptransporteurope.com/en/marseille/programme/hackathon-aetl",
+    "https://toptransporteurope.com/en/marseille/programme/hackathon-aetl"
    ],
    "cost_from_campus": {
     "mode": "train",
